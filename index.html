@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sony BURANO: 폴스 컬러(False Color) 완벽 가이드</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: #111827; /* Tailwind gray-900 */
+            color: #F3F4F6; /* Tailwind gray-100 */
+        }
+        .color-swatch {
+            width: 24px;
+            height: 24px;
+            border-radius: 4px;
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 12px;
+            box-shadow: 0 0 0 1px rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto space-y-8">
+        
+        <!-- Header Section -->
+        <header class="text-center py-8 border-b border-gray-800">
+            <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-white mb-3">Sony BURANO 폴스 컬러 가이드</h1>
+            <p class="text-gray-400 text-lg">사용자 정의 버튼 할당 및 IRE 노출 차트 판독법</p>
+        </header>
+
+        <!-- Section 1: Assign Button Instructions -->
+        <section class="bg-gray-800 rounded-2xl p-6 sm:p-8 shadow-xl border border-gray-700">
+            <div class="flex items-center mb-6">
+                <i data-lucide="settings-2" class="w-8 h-8 text-blue-400 mr-3"></i>
+                <h2 class="text-2xl font-semibold text-white">폴스 컬러 사용자 정의 버튼(Assign Button) 할당 방법</h2>
+            </div>
+            
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                부라노는 총 11개의 어사인(Assign) 버튼을 제공합니다. 촬영 중 노출을 즉각적으로 확인하기 위해, 
+                접근하기 쉬운 버튼(예: LCD 모듈의 버튼이나 그립의 버튼)에 폴스 컬러를 할당하는 것을 적극 권장합니다.
+            </p>
+
+            <div class="space-y-4">
+                <div class="flex items-start bg-gray-900/50 p-4 rounded-xl border border-gray-700/50">
+                    <div class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 font-bold mr-4">1</div>
+                    <div>
+                        <h3 class="text-white font-medium text-lg">전체 화면 메뉴 진입</h3>
+                        <p class="text-gray-400 mt-1">카메라 측면의 <span class="bg-gray-700 px-2 py-0.5 rounded text-gray-200 text-sm">MENU</span> 버튼을 길게 눌러 <strong>전체 화면 메뉴</strong>를 호출합니다.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start bg-gray-900/50 p-4 rounded-xl border border-gray-700/50">
+                    <div class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 font-bold mr-4">2</div>
+                    <div>
+                        <h3 class="text-white font-medium text-lg">어사인 버튼 메뉴 이동</h3>
+                        <p class="text-gray-400 mt-1">메뉴 목록에서 <span class="bg-gray-700 px-2 py-0.5 rounded text-gray-200 text-sm">Project</span> 항목으로 이동한 뒤, <span class="bg-gray-700 px-2 py-0.5 rounded text-gray-200 text-sm">Assign Button</span> 설정으로 들어갑니다.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start bg-gray-900/50 p-4 rounded-xl border border-gray-700/50">
+                    <div class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 font-bold mr-4">3</div>
+                    <div>
+                        <h3 class="text-white font-medium text-lg">버튼 선택 및 기능 할당</h3>
+                        <p class="text-gray-400 mt-1">
+                            원하는 버튼(예: LCD 화면 하단의 Assign 8번~11번 중 하나)을 선택합니다.<br>
+                            기능 목록에서 <span class="text-blue-300 font-semibold border-b border-blue-400/30">False Color</span>를 찾아 연결해 줍니다.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-start bg-gray-900/50 p-4 rounded-xl border border-gray-700/50">
+                    <div class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-green-500/20 text-green-400 font-bold mr-4"><i data-lucide="check" class="w-5 h-5"></i></div>
+                    <div>
+                        <h3 class="text-white font-medium text-lg">완료 및 확인</h3>
+                        <p class="text-gray-400 mt-1">이제 촬영 모드에서 설정한 버튼을 누를 때마다 화면에 무지개색의 폴스 컬러 맵이 켜지고 꺼집니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: False Color Chart -->
+        <section class="bg-gray-800 rounded-2xl overflow-hidden shadow-xl border border-gray-700">
+            <div class="p-6 sm:p-8 border-b border-gray-700 flex items-center justify-between flex-wrap gap-4">
+                <div class="flex items-center">
+                    <i data-lucide="palette" class="w-8 h-8 text-pink-400 mr-3"></i>
+                    <h2 class="text-2xl font-semibold text-white">폴스 컬러(False Color) IRE 노출 차트</h2>
+                </div>
+                <div class="text-sm bg-gray-900 text-gray-400 px-3 py-1.5 rounded-lg border border-gray-700">
+                    기준: S-Log3 / s709 LUT 적용 시
+                </div>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-gray-900/80 text-gray-400 text-sm uppercase tracking-wider">
+                            <th class="p-4 font-medium pl-8">색상 (Color)</th>
+                            <th class="p-4 font-medium">의미 (Meaning)</th>
+                            <th class="p-4 font-medium">IRE 수치</th>
+                            <th class="p-4 font-medium pr-8">대응 방법 (Action)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-700/50 text-gray-200">
+                        <!-- Red -->
+                        <tr class="hover:bg-gray-700/30 transition-colors">
+                            <td class="p-4 pl-8 font-medium flex items-center">
+                                <div class="color-swatch bg-red-500"></div>
+                                <span class="text-red-400">빨간색 (Red)</span>
+                            </td>
+                            <td class="p-4 font-bold text-white">화이트 클리핑 (손실)</td>
+                            <td class="p-4 font-mono text-red-300">99% 이상</td>
+                            <td class="p-4 text-gray-400">데이터 유실 발생. 가변 ND 필터나 조리개로 노출을 즉시 낮추세요.</td>
+                        </tr>
+                        <!-- Yellow -->
+                        <tr class="hover:bg-gray-700/30 transition-colors">
+                            <td class="p-4 pl-8 font-medium flex items-center">
+                                <div class="color-swatch bg-yellow-400"></div>
+                                <span class="text-yellow-400">노란색 (Yellow)</span>
+                            </td>
+                            <td class="p-4">하이라이트 경계</td>
+                            <td class="p-4 font-mono text-yellow-300">90% ~ 95%</td>
+                            <td class="p-4 text-gray-400">밝은 부분의 디테일 한계점입니다. 얼굴에 닿지 않게 주의하세요.</td>
+                        </tr>
+                        <!-- Pink -->
+                        <tr class="hover:bg-gray-700/30 transition-colors bg-pink-500/5">
+                            <td class="p-4 pl-8 font-medium flex items-center">
+                                <div class="color-swatch bg-pink-400"></div>
+                                <span class="text-pink-400">분홍색 (Pink)</span>
+                            </td>
+                            <td class="p-4 font-semibold text-pink-200">밝은 피부 톤 (+1 Stop)</td>
+                            <td class="p-4 font-mono text-pink-300">60% ~ 70%</td>
+                            <td class="p-4 text-gray-300">밝은 조명을 받은 인물의 얼굴 하이라이트가 위치하기 가장 좋은 영역입니다.</td>
+                        </tr>
+                        <!-- Grey -->
+                        <tr class="hover:bg-gray-700/30 transition-colors">
+                            <td class="p-4 pl-8 font-medium flex items-center">
+                                <div class="color-swatch bg-gray-400"></div>
+                                <span class="text-gray-300">회색 (Grey)</span>
+                            </td>
+                            <td class="p-4 font-semibold text-gray-200">중간 피부 톤 (Mid Skin)</td>
+                            <td class="p-4 font-mono text-gray-400">45% ~ 55%</td>
+                            <td class="p-4 text-gray-400">일반적인 인물 피부 톤의 기준이 되는 영역입니다.</td>
+                        </tr>
+                        <!-- Green -->
+                        <tr class="hover:bg-gray-700/30 transition-colors bg-green-500/5">
+                            <td class="p-4 pl-8 font-medium flex items-center">
+                                <div class="color-swatch bg-green-500"></div>
+                                <span class="text-green-400">녹색 (Green)</span>
+                            </td>
+                            <td class="p-4 font-semibold text-green-200">18% 미들 그레이</td>
+                            <td class="p-4 font-mono text-green-300">40% ~ 45%</td>
+                            <td class="p-4 text-gray-300">표준 반사판(그레이 카드)을 측정했을 때 맞춰야 하는 기준 노출점입니다.</td>
+                        </tr>
+                        <!-- Blue -->
+                        <tr class="hover:bg-gray-700/30 transition-colors">
+                            <td class="p-4 pl-8 font-medium flex items-center">
+                                <div class="color-swatch bg-blue-500"></div>
+                                <span class="text-blue-400">파란색 (Blue)</span>
+                            </td>
+                            <td class="p-4">딥 쉐도우</td>
+                            <td class="p-4 font-mono text-blue-300">3% ~ 5%</td>
+                            <td class="p-4 text-gray-400">어두운 부분의 디테일을 살릴 수 있는 마지노선입니다.</td>
+                        </tr>
+                        <!-- Purple -->
+                        <tr class="hover:bg-gray-700/30 transition-colors">
+                            <td class="p-4 pl-8 font-medium flex items-center">
+                                <div class="color-swatch bg-purple-600"></div>
+                                <span class="text-purple-400">보라색 (Purple)</span>
+                            </td>
+                            <td class="p-4 font-bold text-white">블랙 클리핑 (손실)</td>
+                            <td class="p-4 font-mono text-purple-300">0% 이하</td>
+                            <td class="p-4 text-gray-400">암부 데이터 유실 발생. 조명을 추가하거나 Base ISO를 3200으로 변경하세요.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="p-6 bg-gray-900/50 border-t border-gray-700 text-sm text-gray-400 flex items-start">
+                <i data-lucide="lightbulb" class="w-5 h-5 text-yellow-500 mr-2 flex-shrink-0"></i>
+                <p><strong>촬영감독의 Tip:</strong> 인물 촬영 시, 인물의 주광(Key Light)을 받는 얼굴 면이 주로 <strong>회색(Grey)</strong>에서 <strong>분홍색(Pink)</strong> 사이에 위치하도록 조명을 세팅하면 가장 자연스럽고 예쁜 스킨 톤을 얻을 수 있습니다.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
